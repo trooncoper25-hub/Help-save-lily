@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Help Save Baby Lily</title>
+<style>
+body{
+font-family:Arial;
+max-width:800px;
+margin:auto;
+padding:20px;
+}
+img{
+width:100%;
+border-radius:10px;
+}
+.button{
+background:#ff4fa0;
+color:white;
+padding:15px 25px;
+text-decoration:none;
+border-radius:8px;
+display:inline-block;
+}
+.progress{
+background:#ddd;
+height:25px;
+border-radius:20px;
+}
+.bar{
+background:#4CAF50;
+width:35%;
+height:25px;
+border-radius:20px;
+}
+</style>
+</head>
+<body>
+
+<h1>💗 Help Save Baby Lily</h1>
+
+<img src="https://your-image-link.jpg">
+
+<h2>Goal: $50,000</h2>
+
+<div class="progress">
+<div class="bar"></div>
+</div>
+
+<p>
+Baby Lily is receiving medical treatment and needs support.
+Every donation helps.
+</p>
+
+<a class="button" href="YOUR_DONATION_LINK">
+Donate Now
+</a>
+
+</body>
+</html>
